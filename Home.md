@@ -4,8 +4,8 @@
 * [受信回路](spec/get)
 
 ## ステートマシンの状態
-* [送信回路](state/)
-* [受信回路](state/get)
+* [送信回路](state/statesend)
+* [受信回路](state/stateget)
 
 #備考
 vhdlはここからダウンロードしてください。
